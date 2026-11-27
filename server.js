@@ -21,7 +21,7 @@ const categorias = [
 ];
 
 app.get("/", (req, res) => {
-  res.json({ status: "ok", servico: "ShopAPI" });
+  res.json({ status: "ok", servico: "LojinhaAPI" });
 });
 
 app.get("/produtos", (req, res) => {
@@ -34,5 +34,5 @@ app.get("/categorias", (req, res) => {
 
 const PORTA = 3000;
 app.listen(PORTA, () => {
-  console.log(`ShopAPI rodando em http://localhost:${PORTA}`);
+  console.log(`LojinhaAPI rodando em http://localhost:${PORTA}`);
 });
